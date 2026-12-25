@@ -2,7 +2,7 @@
 
 I'm a data science student at UC Davis (B.S. 2027). I build financial tools and machine learning projects, and I like finding out when a simple model is good enough.
 
-[Portfolio](https://vermakshat.com) · [LinkedIn](https://linkedin.com/in/akshat-verma-73bbb0218) · [Email](mailto:akshat.verma3005@gmail.com)
+[Portfolio](https://vermakshat.com) · [FinSavoir](https://finsavoir.com) · [LinkedIn](https://linkedin.com/in/akshat-verma-73bbb0218) · [Email](mailto:akshat.verma3005@gmail.com)
 
 ## Finance
 
